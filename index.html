@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en" class="__variable_188709 __variable_9a8899 dark" data-scrapbook-source="https://www.miyaku.ai/chat"
+  data-scrapbook-create="20251204160635868" data-scrapbook-adoptedstylesheet-1=":host { z-index: var(--w3m-z-index); display: block; backface-visibility: hidden; position: fixed; inset: 0px; pointer-events: none; opacity: 0; background-color: var(--wui-cover); transition: opacity 0.2s var(--wui-ease-out-power-2); will-change: opacity; }
+
+:host(.open) { opacity: 1; }
+
+wui-card { max-width: var(--w3m-modal-width); width: 100%; position: relative; animation-name: ; animation-duration: ; animation-timing-function: ; animation-delay: ; animation-iteration-count: ; animation-direction: ; animation-play-state: ; animation-fill-mode: backwards; outline: none; }
+
+wui-card[shake=&quot;true&quot;] { animation: zoom-in 0.2s var(--wui-ease-out-power-2),
+      w3m-shake 0.5s var(--wui-ease-out-power-2); }
+
+wui-flex { overflow: hidden auto; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+
+@media (max-height: 700px) and (min-width: 431px) {
+  wui-flex { align-items: flex-start; }
+  wui-card { margin: var(--wui-spacing-xxl) 0px; }
+}
+
+@media (max-width: 430px) {
+  wui-flex { align-items: flex-end; }
+  wui-card { max-width: 100%; border-bottom-left-radius: 0px; border-bottom-right-radius: 0px; border-bottom: medium; animation: slide-in 0.2s var(--wui-ease-out-power-2); }
+  wui-card[shake=&quot;true&quot;] { animation: slide-in 0.2s var(--wui-ease-out-power-2),
+        w3m-shake 0.5s var(--wui-ease-out-power-2); }
+}
+
+@keyframes zoom-in {
+  0% { transform: scale(0.95) translateY(0px); }
+  100% { transform: scale(1) translateY(0px); }
+}
+
+@keyframes slide-in {
+  0% { transform: scale(1) translateY(50px); }
+  100% { transform: scale(1) translateY(0px); }
+}
+
+@keyframes w3m-shake {
+  0% { transform: scale(1) rotate(0deg); }
+  20% { transform: scale(1) rotate(-1deg); }
+  40% { transform: scale(1) rotate(1.5deg); }
+  60% { transform: scale(1) rotate(-1.5deg); }
+  80% { transform: scale(1) rotate(1deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes w3m-view-height {
+  0% { height: var(--prev-height); }
+  100% { height: var(--new-height); }
+}"
+  data-scrapbook-adoptedstylesheet-0="._82cc3ef482fb9024 { display: flex; height: 20px; padding: 0px 8px; justify-content: center; align-items: center; gap: 10px; border-radius: 4px; color: var(--text-on-accent-primary-light, #fff); text-align: center; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 20px; }
+
+._5873ffaa8344db72 { background: var(--system-success-light, #036D3F); }
+
+.d84ccfce5dd08228 { background: var(--system-attention-light, #DB1F1F); }
+
+.becbd274ebc88f1f { align-self: stretch; font-feature-settings: &quot;init&quot;, &quot;fina&quot;; font-family: Inter, Arial, Helvetica, sans-serif; font-style: normal; line-height: 20px; }
+
+._0d3b13aece25ae10 { color: var(--text-primary-light, #1b1b1b); font-size: 14px; font-weight: 600; }
+
+._5e9debfce6270100 { color: var(--text-primary-light, #5E5E5E); font-size: 14px; font-weight: 400; }
+
+._9be253c42f4a473f { align-self: stretch; background-color: rgba(239, 52, 52, 0.15); color: var(--text-primary-light, #000000); border-radius: 4px; top: 50%; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 16px; list-style: none; display: flex; align-items: center; min-height: 32px; }
+
+._9be253c42f4a473f &gt; .bb463e426a71dd19 { position: relative; display: flex; align-items: center; margin: 0px 12px; padding-top: 6px; padding-bottom: 6px; }
+
+._9be253c42f4a473f &gt; .bb463e426a71dd19::before { content: &quot;&quot;; display: inline-block; width: 5px; height: 5px; margin-right: 12px; background-color: rgb(219, 31, 31); border-radius: 50%; }
+
+.fe883f3114586901 { position: absolute; z-index: 10000; display: flex; width: 401px; padding: 15px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 16px; border-radius: 7px; background: rgb(255, 255, 255); box-shadow: rgba(27, 27, 27, 0.12) 4px 8px 8px; direction: ltr; }
+
+._13f9509e980717d4 { width: 24px; height: 24px; margin-bottom: -5px; }
+
+._6ccdde6c449500e4 { border: 1px solid var(--system-success-light, rgb(3, 109, 63)); }
+
+._967c9172559caf3c { border: 1px solid var(--system-attention-light, rgb(219, 31, 31)); }
+
+._937691bf0138bc26 { display: flex; justify-content: space-between; width: 100%; }
+
+._8e0b3a6624ce4b97 { height: 20px; width: auto; }
+
+._6c6bec34b795212d { width: 100%; display: flex; flex-direction: column; gap: 8px; }
+
+._4f714f8c217e8d10 { display: flex; flex-direction: column; align-items: flex-start; align-self: stretch; box-shadow: var(--ref-size-drop-shadow-x-10, 0px) var(--ref-size-drop-shadow-y-10, 14px) var(--ref-size-drop-shadow-blur-10, 35px) var(--ref-size-drop-shadow-spread-10, 0px) #00000014; }
+
+.a86f57a27e8c7643 { display: none !important; }
+
+._5f50c9ce50ac1566 { display: flex; padding: 3px 8px; justify-content: space-between; align-items: center; align-self: stretch; border-bottom: 1px solid var(--border-border-secondary, #E2E2E4); background: var(--bg-bg-accent-subtle, #F3F7FC); }
+
+.d0c250cbe636f1d7 { display: flex; align-items: center; gap: 6px; }
+
+.b7e975b2ffed7c01 { order: 1; display: flex; width: 68px; height: 14.316px; justify-content: center; align-items: center; gap: 5.335px; background-image: url(&quot;&quot;); }
+
+._63c6d6654927d5af { order: 2; width: 1px; height: 11px; background: var(--border-border-secondary, #E2E2E4); }
+
+._476175bbbffff179 { order: 3; color: rgb(51, 55, 64); font-family: Segoe UI; font-size: 10px; font-style: normal; font-weight: 600; line-height: 14px; }
+
+.ffbe82a554934dab { display: flex; width: 24px; height: 24px; justify-content: center; align-items: center; fill: var(--Icon-icon-primary, #1B1B1B); background-image: url(&quot;&quot;); cursor: pointer; }
+
+.efef57cd89b5ca8d { background: var(--bg-bg-accent-subtle, #F3F7FC); display: flex; padding: var(--spacing-spacing-6, 24px); align-items: flex-start; justify-content: center; gap: 30px; align-self: stretch; flex-direction: row; }
+
+._85d5c7b5d36ec191 { width: 100%; max-width: 800px; margin: 0px auto; display: flex; flex-direction: row; gap: 30px; align-items: center; justify-content: center; box-sizing: border-box; }
+
+.d5fa6dd791d2fa4b { flex-shrink: 0; align-self: stretch; display: flex; width: 74px; height: 110px; flex-direction: column; align-items: flex-start; gap: 10px; background-image: url(&quot;&quot;); background-repeat: no-repeat; }
+
+.b8fdab42a182b16f { display: flex; padding-right: 40px; flex-direction: column; align-items: flex-start; gap: 16px; flex: 1 0 0px; }
+
+._3373bc8163bac7ae { display: flex; align-items: center; gap: 8px; align-self: stretch; color: var(--text-text-primary, #2A2B32); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-lg, 20px); font-style: normal; font-weight: var(--fontWeight-bold, 600); line-height: var(--lineHeight-xl-lg, 30px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+._3e76b0cdbb6c9585 { align-self: stretch; color: var(--text-text-primary, #2A2B32); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-sm, 14px); font-style: normal; font-weight: var(--fontWeight-normal, 400); line-height: var(--lineHeight-xl-sm, 21px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+.f6d46e1ce7162d30 { display: flex; width: 616px; height: 34px; padding: var(--spacing-spacing-0, 0px) 0px; align-items: center; align-content: center; gap: 12px; flex-wrap: wrap; }
+
+.fa01641802a4e7ef { display: flex; align-items: center; gap: 12px; }
+
+.cbb85200606868ce { display: flex; padding: 8px 24px; justify-content: center; align-items: center; border-radius: 4px; border: 1px solid var(--core-blue-blue-600, #3E5FFF); text-align: center; font-feature-settings: &quot;liga&quot; 0, &quot;clig&quot; 0; font-family: Inter; font-size: 12px; font-style: normal; font-weight: 600; line-height: 18px; }
+
+._2edb2deeb4abe096 { background: var(--core-blue-blue-600, #3E5FFF); color: var(--core-neutral-neutral-0, #FFF); cursor: pointer; }
+
+._6494a3e33d506770 { background: var(--bg-bg-accent-subtle, #F3F7FC); color: var(--core-blue-blue-600, #3E5FFF); cursor: pointer; }
+
+.cd20773f4c24fc80 { background: var(--core-blue-blue-600, #3E5FFF); color: var(--core-neutral-neutral-0, #FFF); cursor: pointer; }
+
+.a9d0bebecdf4795f { display: flex; padding: 8px var(--spacing-spacing-0, 0px); justify-content: flex-end; align-items: center; border-radius: 4px; color: var(--core-blue-blue-600, #3E5FFF); text-align: center; font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-xs, 12px); font-style: normal; font-weight: var(--fontWeight-medium, 500); line-height: var(--lineHeight-xl-xs, 18px); letter-spacing: var(--letterSpacing-md, 0px); text-decoration-line: underline; text-decoration-style: solid; text-decoration-skip-ink: none; text-decoration-thickness: auto; text-underline-offset: auto; text-underline-position: from-font; cursor: pointer; }
+
+._2edb2deeb4abe096:hover { background-color: rgb(110, 134, 254); }
+
+._6494a3e33d506770:hover { color: rgb(48, 94, 178); }
+
+.cd20773f4c24fc80:hover { background-color: rgb(110, 134, 254); }
+
+.a9d0bebecdf4795f:hover { color: rgb(48, 94, 178); }
+
+._57b3b929a3fddc61 { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: var(--spacing-spacing-6, 24px) 260px; gap: 30px; align-self: stretch; background: var(--bg-bg-accent-subtle, #F3F7FC); }
+
+.d21b2eb73a32c5ef { display: flex; padding-right: 40px; flex-direction: column; align-items: flex-start; gap: 16px; flex: 1 0 0px; }
+
+._6c23a3e1c73b8c0a { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--spacing-spacing-3, 12px); align-self: stretch; }
+
+._9154bbb4c166d390 { display: flex; justify-content: center; flex-direction: row; align-items: center; gap: 8px; align-self: stretch; }
+
+.f5aea359d187c761 { display: flex; flex-shrink: 0; flex-direction: column; align-items: center; gap: var(--spacing-spacing-2, 8px); width: 24px; height: 24px; background-image: url(&quot;&quot;); }
+
+._947f777336996a4f { color: var(--text-text-primary, #2A2B32); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-md, 16px); font-style: normal; font-weight: var(--fontWeight-bold, 600); line-height: var(--lineHeight-xl-md, 24px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+._547a06a0a44bd9c3 { color: var(--text-text-secondary, #4D4E56); font-family: var(--fontFamily-body, Inter); font-size: var(--fontSize-xl-xs, 12px); font-style: normal; font-weight: var(--fontWeight-normal, 400); line-height: var(--lineHeight-xl-xs, 18px); letter-spacing: var(--letterSpacing-md, 0px); }
+
+@media (max-width: 600px) {
+  ._5f50c9ce50ac1566 { justify-content: flex-start; align-items: center; padding: 6px 4px; }
+  .d0c250cbe636f1d7 { flex-flow: row; justify-content: flex-start; align-items: center; gap: 8px; width: 100%; }
+  .b7e975b2ffed7c01 { display: flex !important; min-width: 40px; min-height: 10px; justify-content: center; align-items: center; }
+  ._476175bbbffff179 { display: flex; align-items: center; }
+  ._5f50c9ce50ac1566 { justify-content: center; align-items: center; padding: 6px 4px; }
+  .efef57cd89b5ca8d { flex-direction: column; align-items: center; padding: 16px 8px; gap: 16px; }
+  ._85d5c7b5d36ec191 { padding: 0px 8px; }
+  .d5fa6dd791d2fa4b { width: 74px; height: 110px; display: flex; flex-direction: row; justify-content: center; align-items: center; margin-left: auto; margin-right: auto; gap: 8px; background-size: contain; background-repeat: no-repeat; background-position: center center; flex-shrink: 0; }
+  .b8fdab42a182b16f { padding-right: 0px; width: 100%; gap: 12px; align-items: center; }
+  ._3373bc8163bac7ae, ._3e76b0cdbb6c9585 { text-align: center; align-items: center; justify-content: center; width: 100%; }
+  .f6d46e1ce7162d30 { width: 100%; flex-direction: column; height: auto; gap: 8px; justify-content: center; align-items: stretch; }
+  .fa01641802a4e7ef { flex-direction: column; gap: 8px; width: 100%; justify-content: center; align-items: stretch; }
+  .cbb85200606868ce { width: 100%; justify-content: center; align-items: center; box-sizing: border-box; }
+  .a9d0bebecdf4795f { display: block; margin-left: auto; margin-right: auto; width: fit-content; }
+  ._57b3b929a3fddc61 { padding: 16px 8px; gap: 16px; align-items: center; justify-content: center; }
+  ._6c23a3e1c73b8c0a { gap: 8px; align-items: center; text-align: center; width: 100%; }
+  ._9154bbb4c166d390 { flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: var(--spacing-spacing-3, 12px); align-self: stretch; }
+  ._547a06a0a44bd9c3 { text-align: center; font-size: 12px; line-height: 18px; padding: 0px 4px; }
+}
+
+@media (max-width: 990px) {
+  ._85d5c7b5d36ec191 { flex-direction: column; align-items: center; padding: 0px 24px; gap: 16px; }
+  .efef57cd89b5ca8d { flex-direction: column; align-items: center; padding: 16px 24px; gap: 16px; }
+  .d5fa6dd791d2fa4b { width: 74px; height: 110px; display: flex; flex-direction: row; justify-content: center; align-items: center; margin-left: auto; margin-right: auto; gap: 8px; background-size: contain; background-repeat: no-repeat; background-position: center center; flex-shrink: 0; }
+  .b8fdab42a182b16f { padding-right: 0px; width: 100%; gap: 12px; align-items: center; }
+  ._3373bc8163bac7ae, ._3e76b0cdbb6c9585 { text-align: center; align-items: center; justify-content: center; width: 100%; }
+  .f6d46e1ce7162d30 { width: 100%; flex-direction: column; height: auto; gap: 8px; justify-content: center; align-items: stretch; }
+  .fa01641802a4e7ef { flex-direction: column; gap: 8px; width: 100%; justify-content: center; align-items: stretch; }
+  .cbb85200606868ce { width: 100%; justify-content: center; align-items: center; box-sizing: border-box; }
+  .a9d0bebecdf4795f { display: block; margin-left: auto; margin-right: auto; width: fit-content; }
+  ._57b3b929a3fddc61 { padding: 16px 24px; gap: 16px; align-items: center; justify-content: center; }
+  ._6c23a3e1c73b8c0a { gap: 8px; align-items: center; text-align: center; width: 100%; }
+  ._9154bbb4c166d390 { flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: var(--spacing-spacing-3, 12px); align-self: stretch; }
+  ._547a06a0a44bd9c3 { text-align: center; font-size: 12px; line-height: 18px; padding: 0px 4px; }
+}
+
+.a67dc7a5763ea4ed { display: flex; flex-direction: column; margin: 0px; }
+
+._4dcd17c69f59a81f { width: 100%; height: 30px; display: flex; flex-direction: column; justify-content: center; background-color: rgb(255, 255, 255); border: medium; }
+
+._5295f82d2c2e0b66 { display: flex; flex-direction: row; justify-content: space-between; }
+
+._75c74609ec3d9a15 { order: 1; align-self: center; width: 68px; height: 24px; margin-left: 8px; background-image: url(&quot;&quot;); background-position: left 0px top 8px; background-repeat: no-repeat; background-size: auto 14px; }
+
+.cc6efb6fc88e1755 { order: 2; place-self: center end; width: 24px; height: 24px; background-color: transparent; color: rgb(85, 85, 85); border: medium; text-align: center; text-decoration: none; font-size: 14px; margin: 0px 8px 0px 0px; cursor: pointer; }
+
+._900b6933c13dfe83 { display: flex; align-items: center; justify-content: center; width: 100%; padding-top: 24px; padding-bottom: 24px; gap: 30px; background: var(--bg-bg-accent-subtle, #F3F7FC); margin: 0px; }
+
+._2c28b13ad4e60f35 { display: flex; flex-direction: column; align-items: flex-start; padding-right: 16px; margin: 0px; }
+
+._39569aff69b135e5 { background-image: url(&quot;&quot;); background-position: center center; background-repeat: no-repeat; background-size: cover; width: 75px; height: 75px; flex-shrink: 0; margin-left: 16px; margin-top: 0px; }
+
+.d3c3e9e61f5b37a5 { color: var(--text-text-primary, #2A2B32); font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 28px; font-style: normal; font-weight: 600; line-height: 40px; letter-spacing: -0.56px; margin: 0px; }
+
+.a22c63e4a725662b { color: var(--text-text-secondary, #4D4E56); font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 16px; font-style: normal; font-weight: 400; line-height: 24px; text-align: left; max-width: 875px; margin: 0px; }
+
+.dafb69299101093a { color: var(--text-text-secondary, #4D4E56); font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 14px; font-style: normal; font-weight: 600; line-height: 21px; text-align: left; max-width: 875px; margin: 6px 0px 0px; }
+
+.ba9a5dc88a94d117 { text-align: left; margin: 0px 0px 0px 10px; }
+
+.ba9a5dc88a94d117::before { content: &quot;•&quot;; padding-right: 5px; }
+
+._2852e2e025e95ea2 { display: flex; flex-direction: row; align-items: flex-start; margin-top: 16px; gap: 12px; }
+
+._6d59868e6b930f89 { font-feature-settings: &quot;clig&quot; 0, &quot;liga&quot; 0; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 18px; text-align: center; text-decoration: none; padding: 8px 24px; cursor: pointer; transition-duration: 0.4s; border-radius: 4px; margin: 0px; }
+
+.a92c8e1be321a9cb { background-color: rgb(62, 95, 255); color: rgb(255, 255, 255); border: 1px solid rgb(62, 95, 255); }
+
+.a92c8e1be321a9cb:hover { background-color: rgb(110, 134, 254); }
+
+._05baebd049060a9f { background-color: rgb(243, 247, 252); color: rgb(70, 135, 255); font-weight: 600; border: 1px solid rgb(62, 95, 255); }
+
+._05baebd049060a9f:hover { color: rgb(48, 94, 178); }
+
+._95a734b80fe39bd8 { border-block: initial; border-inline: initial; border-start-start-radius: initial; border-start-end-radius: initial; border-end-start-radius: initial; border-end-end-radius: initial; overflow-block: initial; overflow-inline: initial; overscroll-behavior-block: initial; overscroll-behavior-inline: initial; margin-block: initial; margin-inline: initial; scroll-margin-block: initial; scroll-margin-inline: initial; padding-block: initial; padding-inline: initial; scroll-padding-block: initial; scroll-padding-inline: initial; inset-block: initial; inset-inline: initial; block-size: initial; min-block-size: initial; max-block-size: initial; inline-size: initial; min-inline-size: initial; max-inline-size: initial; contain-intrinsic-block-size: initial; contain-intrinsic-inline-size: initial; background: initial; background-blend-mode: initial; border: initial; border-radius: initial; box-decoration-break: initial; -moz-float-edge: initial; float: initial; clear: initial; vertical-align: initial; baseline-source: initial; overflow: initial; overflow-anchor: initial; transform: initial; rotate: initial; scale: initial; translate: initial; offset: initial; scroll-behavior: initial; scroll-snap-align: initial; scroll-snap-type: initial; scroll-snap-stop: initial; overscroll-behavior: initial; isolation: initial; break-after: initial; break-before: initial; break-inside: initial; resize: initial; perspective: initial; perspective-origin: initial; backface-visibility: initial; transform-box: initial; transform-style: initial; transform-origin: initial; contain: initial; content-visibility: initial; container: initial; appearance: initial; -moz-orient: initial; will-change: initial; shape-image-threshold: initial; shape-margin: initial; shape-outside: initial; touch-action: initial; -webkit-line-clamp: initial; scrollbar-gutter: initial; zoom: initial; columns: initial; column-fill: initial; column-rule: initial; column-span: initial; content: initial; counter-increment: initial; counter-reset: initial; counter-set: initial; opacity: initial; box-shadow: initial; clip: initial; filter: initial; backdrop-filter: initial; mix-blend-mode: initial; font: initial; font-synthesis: initial; font-palette: initial; math-depth: initial; math-style: initial; visibility: initial; writing-mode: initial; text-orientation: initial; print-color-adjust: initial; image-rendering: initial; image-orientation: initial; dominant-baseline: initial; text-anchor: initial; color-interpolation: initial; color-interpolation-filters: initial; fill: initial; fill-opacity: initial; fill-rule: initial; shape-rendering: initial; stroke: initial; stroke-width: initial; stroke-linecap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-opacity: initial; stroke-dasharray: initial; stroke-dashoffset: initial; clip-rule: initial; marker: initial; paint-order: initial; border-collapse: initial; empty-cells: initial; caption-side: initial; border-spacing: initial; color: initial; text-transform: initial; hyphens: initial; -moz-text-size-adjust: initial; text-indent: initial; overflow-wrap: initial; word-break: initial; text-justify: initial; text-align-last: initial; text-align: initial; letter-spacing: initial; word-spacing: initial; white-space: initial; text-autospace: initial; text-shadow: initial; text-emphasis: initial; text-emphasis-position: initial; tab-size: initial; line-break: initial; -webkit-text-fill-color: initial; -webkit-text-stroke: initial; ruby-align: initial; ruby-position: initial; text-combine-upright: initial; text-rendering: initial; text-underline-offset: initial; text-underline-position: initial; text-decoration-skip-ink: initial; hyphenate-character: initial; forced-color-adjust: initial; -webkit-text-security: initial; hyphenate-limit-chars: initial; text-wrap: initial; cursor: initial; pointer-events: initial; caret-color: initial; accent-color: initial; color-scheme: initial; scrollbar-color: initial; list-style: initial; quotes: initial; overflow-clip-margin: initial; scroll-margin: initial; outline: initial; outline-offset: initial; padding: initial; scroll-padding: initial; page: initial; right: initial; bottom: initial; flex-wrap: initial; place-content: initial; place-items: initial; flex: initial; place-self: initial; order: initial; height: initial; min-height: initial; max-height: initial; min-width: initial; max-width: initial; box-sizing: initial; object-fit: initial; object-position: initial; grid-area: initial; grid: initial; gap: initial; aspect-ratio: initial; contain-intrinsic-size: initial; vector-effect: initial; stop-color: initial; stop-opacity: initial; flood-color: initial; flood-opacity: initial; lighting-color: initial; mask-type: initial; clip-path: initial; mask: initial; x: initial; y: initial; cx: initial; cy: initial; rx: initial; ry: initial; r: initial; d: initial; table-layout: initial; text-overflow: initial; text-decoration: initial; ime-mode: initial; scrollbar-width: initial; user-select: initial; -moz-force-broken-image-icon: initial; transition: initial; animation: initial; animation-composition: initial; view-transition-name: initial; view-transition-class: initial; -moz-box-align: initial; -moz-box-direction: initial; -moz-box-flex: initial; -moz-box-orient: initial; -moz-box-pack: initial; -moz-box-ordinal-group: initial; position: fixed; width: 100%; top: 0px; left: 0px; display: flex; flex-direction: column; margin: 0px; z-index: 2147483647; }
+
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video { margin: 0px; padding: 0px; border: 0px; font-stretch: inherit; font-size: inherit; font-family: inherit; font-size-adjust: inherit; font-kerning: inherit; font-optical-sizing: inherit; font-language-override: inherit; font-feature-settings: inherit; font-variation-settings: inherit; vertical-align: baseline; line-height: 1.5; letter-spacing: normal; text-transform: none; text-indent: 0px; text-shadow: none; box-shadow: none; outline: none; border-radius: 0px; background: transparent; opacity: 1; filter: none; transform: none; transition: none; animation: none; font-style: normal; font-weight: 400; font-variant: normal; }
+
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display: block; }
+
+body { line-height: 1; }
+
+input, textarea, select, button { font-family: inherit; font-size: 100%; line-height: 1; margin: 0px; padding: 0px; color: initial; }
+
+a { text-decoration: none; color: initial; background-color: transparent; }
+
+ul, ol { list-style: none; }
+
+img, embed, object, iframe { max-width: 100%; }
+
+table { border-collapse: collapse; width: 100%; border-spacing: 0px; }
+
+._09b536ed3ba92ed0 { position: absolute; z-index: 2147483647; display: flex; width: 401px; padding: 15px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 16px; border-radius: 7px; background: rgb(255, 255, 255); box-shadow: rgba(27, 27, 27, 0.12) 4px 8px 8px; border: 1px solid var(--system-attention-light, rgb(219, 31, 31)); direction: ltr; }
+
+._6da09fc7653d157b { display: flex; justify-content: space-between; width: 100%; }
+
+._704250adcb2f8118 { height: 20px; width: auto; }
+
+._5363d61fa04c0ce9 { display: flex; height: 20px; padding: 0px 8px; justify-content: center; align-items: center; gap: 10px; border-radius: 4px; background: var(--system-attention-light, #db1f1f); color: var(--text-on-accent-primary-light, #fff); text-align: center; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 20px; }
+
+._42e5eacb61acfbed { width: 100%; display: flex; flex-direction: column; gap: 8px; }
+
+._8a3d7ee2d5c8e91c { align-self: stretch; font-feature-settings: &quot;init&quot;, &quot;fina&quot;; font-family: Inter, Arial, Helvetica, sans-serif; font-style: normal; line-height: 20px; }
+
+._1ee481b7bab20993 { color: var(--text-primary-light, #1b1b1b); font-size: 14px; font-weight: 600; }
+
+.b0b72e5fbf77b463 { color: var(--text-primary-light, #5e5e5e); font-size: 14px; font-weight: 400; }
+
+._2e6c1e102c044984 { align-self: stretch; background-color: rgba(239, 52, 52, 0.15); color: var(--text-primary-light, #000000); border-radius: 4px; top: 50%; font-family: Inter, Arial, Helvetica, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 16px; list-style: none; display: flex; align-items: center; min-height: 32px; }
+
+._2e6c1e102c044984 &gt; ._4f445831ec1971eb { position: relative; display: flex; align-items: center; margin: 0px 12px; padding-top: 6px; padding-bottom: 6px; }
+
+._2e6c1e102c044984 &gt; ._4f445831ec1971eb::before { content: &quot;&quot;; display: inline-block; width: 5px; height: 5px; margin-right: 12px; background-color: rgb(219, 31, 31); border-radius: 50%; }">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="de70bee13400563f.css" data-precedence="next">
+  <link rel="stylesheet" href="c53e0069ea8dc1e7.css" data-precedence="next">
+  <meta name="next-size-adjust" content="">
+  <title>Miyaku AI</title>
+  <meta name="description" content="Generated by create next app">
+  <link rel="shortcut icon" href="logo.jpg">
+  <link rel="icon" href="logo.jpg">
+  <link rel="apple-touch-icon" href="https://www.miyaku.ai/images/logo.jpg">
+  <style>
+    @import url("css2.css");
+
+    @keyframes w3m-shake {
+      0% {
+        transform: scale(1) rotate(0deg);
+      }
+
+      20% {
+        transform: scale(1) rotate(-1deg);
+      }
+
+      40% {
+        transform: scale(1) rotate(1.5deg);
+      }
+
+      60% {
+        transform: scale(1) rotate(-1.5deg);
+      }
+
+      80% {
+        transform: scale(1) rotate(1deg);
+      }
+
+      100% {
+        transform: scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes w3m-iframe-fade-out {
+      0% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in {
+      0% {
+        transform: translateY(50px);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translateY(0px);
+        opacity: 1;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in-mobile {
+      0% {
+        transform: scale(0.95);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    :root {
+      --w3m-modal-width: 360px;
+      --w3m-color-mix-strength: 0%;
+      --w3m-font-family: Inter, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+      ;
+      --w3m-font-size-master: 10px;
+      --w3m-border-radius-master: 4px;
+      --w3m-z-index: 999;
+
+      --wui-font-family: var(--w3m-font-family);
+
+      --wui-font-size-mini: calc(var(--w3m-font-size-master) * 0.8);
+      --wui-font-size-micro: var(--w3m-font-size-master);
+      --wui-font-size-tiny: calc(var(--w3m-font-size-master) * 1.2);
+      --wui-font-size-small: calc(var(--w3m-font-size-master) * 1.4);
+      --wui-font-size-paragraph: calc(var(--w3m-font-size-master) * 1.6);
+      --wui-font-size-medium: calc(var(--w3m-font-size-master) * 1.8);
+      --wui-font-size-large: calc(var(--w3m-font-size-master) * 2);
+      --wui-font-size-title-6: calc(var(--w3m-font-size-master) * 2.2);
+      --wui-font-size-medium-title: calc(var(--w3m-font-size-master) * 2.4);
+      --wui-font-size-2xl: calc(var(--w3m-font-size-master) * 4);
+
+      --wui-border-radius-5xs: var(--w3m-border-radius-master);
+      --wui-border-radius-4xs: calc(var(--w3m-border-radius-master) * 1.5);
+      --wui-border-radius-3xs: calc(var(--w3m-border-radius-master) * 2);
+      --wui-border-radius-xxs: calc(var(--w3m-border-radius-master) * 3);
+      --wui-border-radius-xs: calc(var(--w3m-border-radius-master) * 4);
+      --wui-border-radius-s: calc(var(--w3m-border-radius-master) * 5);
+      --wui-border-radius-m: calc(var(--w3m-border-radius-master) * 7);
+      --wui-border-radius-l: calc(var(--w3m-border-radius-master) * 9);
+      --wui-border-radius-3xl: calc(var(--w3m-border-radius-master) * 20);
+
+      --wui-font-weight-light: 400;
+      --wui-font-weight-regular: 500;
+      --wui-font-weight-medium: 600;
+      --wui-font-weight-bold: 700;
+
+      --wui-letter-spacing-2xl: -1.6px;
+      --wui-letter-spacing-medium-title: -0.96px;
+      --wui-letter-spacing-title-6: -0.88px;
+      --wui-letter-spacing-large: -0.8px;
+      --wui-letter-spacing-medium: -0.72px;
+      --wui-letter-spacing-paragraph: -0.64px;
+      --wui-letter-spacing-small: -0.56px;
+      --wui-letter-spacing-tiny: -0.48px;
+      --wui-letter-spacing-micro: -0.2px;
+      --wui-letter-spacing-mini: -0.16px;
+
+      --wui-spacing-0: 0px;
+      --wui-spacing-4xs: 2px;
+      --wui-spacing-3xs: 4px;
+      --wui-spacing-xxs: 6px;
+      --wui-spacing-2xs: 7px;
+      --wui-spacing-xs: 8px;
+      --wui-spacing-1xs: 10px;
+      --wui-spacing-s: 12px;
+      --wui-spacing-m: 14px;
+      --wui-spacing-l: 16px;
+      --wui-spacing-2l: 18px;
+      --wui-spacing-xl: 20px;
+      --wui-spacing-xxl: 24px;
+      --wui-spacing-2xl: 32px;
+      --wui-spacing-3xl: 40px;
+      --wui-spacing-4xl: 90px;
+      --wui-spacing-5xl: 95px;
+
+      --wui-icon-box-size-xxs: 14px;
+      --wui-icon-box-size-xs: 20px;
+      --wui-icon-box-size-sm: 24px;
+      --wui-icon-box-size-md: 32px;
+      --wui-icon-box-size-lg: 40px;
+      --wui-icon-box-size-2lg: 48px;
+      --wui-icon-box-size-xl: 64px;
+
+      --wui-icon-size-inherit: inherit;
+      --wui-icon-size-xxs: 10px;
+      --wui-icon-size-xs: 12px;
+      --wui-icon-size-sm: 14px;
+      --wui-icon-size-md: 16px;
+      --wui-icon-size-mdl: 18px;
+      --wui-icon-size-lg: 20px;
+      --wui-icon-size-xl: 24px;
+      --wui-icon-size-xxl: 28px;
+
+      --wui-wallet-image-size-inherit: inherit;
+      --wui-wallet-image-size-sm: 40px;
+      --wui-wallet-image-size-md: 56px;
+      --wui-wallet-image-size-lg: 80px;
+
+      --wui-visual-size-size-inherit: inherit;
+      --wui-visual-size-sm: 40px;
+      --wui-visual-size-md: 55px;
+      --wui-visual-size-lg: 80px;
+
+      --wui-box-size-md: 100px;
+      --wui-box-size-lg: 120px;
+
+      --wui-ease-out-power-2: cubic-bezier(0, 0, 0.22, 1);
+      --wui-ease-out-power-1: cubic-bezier(0, 0, 0.55, 1);
+
+      --wui-ease-in-power-3: cubic-bezier(0.66, 0, 1, 1);
+      --wui-ease-in-power-2: cubic-bezier(0.45, 0, 1, 1);
+      --wui-ease-in-power-1: cubic-bezier(0.3, 0, 1, 1);
+
+      --wui-ease-inout-power-1: cubic-bezier(0.45, 0, 0.55, 1);
+
+      --wui-duration-lg: 200ms;
+      --wui-duration-md: 125ms;
+      --wui-duration-sm: 75ms;
+
+      --wui-path-network-sm: path('M15.4 2.1a5.21 5.21 0 0 1 5.2 0l11.61 6.7a5.21 5.21 0 0 1 2.61 4.52v13.4c0 1.87-1 3.59-2.6 4.52l-11.61 6.7c-1.62.93-3.6.93-5.22 0l-11.6-6.7a5.21 5.21 0 0 1-2.61-4.51v-13.4c0-1.87 1-3.6 2.6-4.52L15.4 2.1Z'
+        );
+
+      --wui-path-network-md: path('M43.4605 10.7248L28.0485 1.61089C25.5438 0.129705 22.4562 0.129705 19.9515 1.61088L4.53951 10.7248C2.03626 12.2051 0.5 14.9365 0.5 17.886V36.1139C0.5 39.0635 2.03626 41.7949 4.53951 43.2752L19.9515 52.3891C22.4562 53.8703 25.5438 53.8703 28.0485 52.3891L43.4605 43.2752C45.9637 41.7949 47.5 39.0635 47.5 36.114V17.8861C47.5 14.9365 45.9637 12.2051 43.4605 10.7248Z'
+        );
+
+      --wui-path-network-lg: path('M78.3244 18.926L50.1808 2.45078C45.7376 -0.150261 40.2624 -0.150262 35.8192 2.45078L7.6756 18.926C3.23322 21.5266 0.5 26.3301 0.5 31.5248V64.4752C0.5 69.6699 3.23322 74.4734 7.6756 77.074L35.8192 93.5492C40.2624 96.1503 45.7376 96.1503 50.1808 93.5492L78.3244 77.074C82.7668 74.4734 85.5 69.6699 85.5 64.4752V31.5248C85.5 26.3301 82.7668 21.5266 78.3244 18.926Z'
+        );
+
+      --wui-width-network-sm: 36px;
+      --wui-width-network-md: 48px;
+      --wui-width-network-lg: 86px;
+
+      --wui-height-network-sm: 40px;
+      --wui-height-network-md: 54px;
+      --wui-height-network-lg: 96px;
+
+      --wui-icon-size-network-xs: 12px;
+      --wui-icon-size-network-sm: 16px;
+      --wui-icon-size-network-md: 24px;
+      --wui-icon-size-network-lg: 42px;
+
+      --wui-color-inherit: inherit;
+
+      --wui-color-inverse-100: #fff;
+      --wui-color-inverse-000: #000;
+
+      --wui-cover: rgba(20, 20, 20, 0.8);
+
+      --wui-color-modal-bg: var(--wui-color-modal-bg-base);
+
+      --wui-color-accent-100: var(--wui-color-accent-base-100);
+      --wui-color-accent-090: var(--wui-color-accent-base-090);
+      --wui-color-accent-080: var(--wui-color-accent-base-080);
+
+      --wui-color-success-100: var(--wui-color-success-base-100);
+
+      --wui-color-error-100: var(--wui-color-error-base-100);
+
+      --wui-icon-box-bg-error-100: var(--wui-icon-box-bg-error-base-100);
+      --wui-icon-box-bg-blue-100: var(--wui-icon-box-bg-blue-base-100);
+      --wui-icon-box-bg-success-100: var(--wui-icon-box-bg-success-base-100);
+      --wui-icon-box-bg-inverse-100: var(--wui-icon-box-bg-inverse-base-100);
+
+      --wui-all-wallets-bg-100: var(--wui-all-wallets-bg-100);
+
+      --wui-avatar-border: var(--wui-avatar-border-base);
+
+      --wui-thumbnail-border: var(--wui-thumbnail-border-base);
+
+      --wui-box-shadow-blue: var(--wui-color-accent-glass-020);
+    }
+
+    @supports (background: color-mix(in srgb, white 50%, black)) {
+      :root {
+        --wui-color-modal-bg: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-modal-bg-base));
+
+        --wui-box-shadow-blue: color-mix(in srgb, var(--wui-color-accent-100) 20%, transparent);
+
+        --wui-color-accent-100: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 100%,
+            transparent);
+        --wui-color-accent-090: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 90%,
+            transparent);
+        --wui-color-accent-080: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 80%,
+            transparent);
+        --wui-color-accent-glass-090: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 90%,
+            transparent);
+        --wui-color-accent-glass-080: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 80%,
+            transparent);
+        --wui-color-accent-glass-020: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 20%,
+            transparent);
+        --wui-color-accent-glass-015: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 15%,
+            transparent);
+        --wui-color-accent-glass-010: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 10%,
+            transparent);
+        --wui-color-accent-glass-005: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 5%,
+            transparent);
+        --wui-color-accent-002: color-mix(in srgb,
+            var(--wui-color-accent-base-100) 2%,
+            transparent);
+
+        --wui-color-fg-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-100));
+        --wui-color-fg-125: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-125));
+        --wui-color-fg-150: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-150));
+        --wui-color-fg-175: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-175));
+        --wui-color-fg-200: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-200));
+        --wui-color-fg-225: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-225));
+        --wui-color-fg-250: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-250));
+        --wui-color-fg-275: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-275));
+        --wui-color-fg-300: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-fg-300));
+
+        --wui-color-bg-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-100));
+        --wui-color-bg-125: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-125));
+        --wui-color-bg-150: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-150));
+        --wui-color-bg-175: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-175));
+        --wui-color-bg-200: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-200));
+        --wui-color-bg-225: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-225));
+        --wui-color-bg-250: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-250));
+        --wui-color-bg-275: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-275));
+        --wui-color-bg-300: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-bg-300));
+
+        --wui-color-success-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-success-base-100));
+        --wui-color-error-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-color-error-base-100));
+
+        --wui-icon-box-bg-error-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-error-base-100));
+        --wui-icon-box-bg-accent-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-blue-base-100));
+        --wui-icon-box-bg-success-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-success-base-100));
+        --wui-icon-box-bg-inverse-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-icon-box-bg-inverse-base-100));
+
+        --wui-all-wallets-bg-100: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-all-wallets-bg-100));
+
+        --wui-avatar-border: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-avatar-border-base));
+
+        --wui-thumbnail-border: color-mix(in srgb,
+            var(--w3m-color-mix) var(--w3m-color-mix-strength),
+            var(--wui-thumbnail-border-base));
+      }
+    }
+  </style>
+  <style>
+    :root {
+      --w3m-color-mix: #000;
+      --w3m-accent: #19c8ff;
+      --w3m-default: #000;
+
+      --wui-color-modal-bg-base: #fff;
+      --wui-color-accent-base-100: var(--w3m-accent);
+
+      --wui-color-blueberry-100: hsla(231, 100%, 70%, 1);
+      --wui-color-blueberry-090: hsla(231, 97%, 72%, 1);
+      --wui-color-blueberry-080: hsla(231, 92%, 74%, 1);
+
+      --wui-color-fg-100: #141414;
+      --wui-color-fg-125: #2d3131;
+      --wui-color-fg-150: #474d4d;
+      --wui-color-fg-175: #636d6d;
+      --wui-color-fg-200: #798686;
+      --wui-color-fg-225: #828f8f;
+      --wui-color-fg-250: #8b9797;
+      --wui-color-fg-275: #95a0a0;
+      --wui-color-fg-300: #9ea9a9;
+
+      --wui-color-bg-100: #ffffff;
+      --wui-color-bg-125: #f5fafa;
+      --wui-color-bg-150: #f3f8f8;
+      --wui-color-bg-175: #eef4f4;
+      --wui-color-bg-200: #eaf1f1;
+      --wui-color-bg-225: #e5eded;
+      --wui-color-bg-250: #e1e9e9;
+      --wui-color-bg-275: #dce7e7;
+      --wui-color-bg-300: #d8e3e3;
+
+      --wui-color-success-base-100: #26b562;
+      --wui-color-error-base-100: #f05142;
+
+      --wui-color-success-glass-001: rgba(38, 181, 98, 0.01);
+      --wui-color-success-glass-002: rgba(38, 181, 98, 0.02);
+      --wui-color-success-glass-005: rgba(38, 181, 98, 0.05);
+      --wui-color-success-glass-010: rgba(38, 181, 98, 0.1);
+      --wui-color-success-glass-015: rgba(38, 181, 98, 0.15);
+      --wui-color-success-glass-020: rgba(38, 181, 98, 0.2);
+      --wui-color-success-glass-025: rgba(38, 181, 98, 0.25);
+      --wui-color-success-glass-030: rgba(38, 181, 98, 0.3);
+      --wui-color-success-glass-060: rgba(38, 181, 98, 0.6);
+      --wui-color-success-glass-080: rgba(38, 181, 98, 0.8);
+
+      --wui-color-error-glass-001: rgba(240, 81, 66, 0.01);
+      --wui-color-error-glass-002: rgba(240, 81, 66, 0.02);
+      --wui-color-error-glass-005: rgba(240, 81, 66, 0.05);
+      --wui-color-error-glass-010: rgba(240, 81, 66, 0.1);
+      --wui-color-error-glass-015: rgba(240, 81, 66, 0.15);
+      --wui-color-error-glass-020: rgba(240, 81, 66, 0.2);
+      --wui-color-error-glass-025: rgba(240, 81, 66, 0.25);
+      --wui-color-error-glass-030: rgba(240, 81, 66, 0.3);
+      --wui-color-error-glass-060: rgba(240, 81, 66, 0.6);
+      --wui-color-error-glass-080: rgba(240, 81, 66, 0.8);
+
+      --wui-icon-box-bg-error-base-100: #f4dfdd;
+      --wui-icon-box-bg-blue-base-100: #d9ecfb;
+      --wui-icon-box-bg-success-base-100: #daf0e4;
+      --wui-icon-box-bg-inverse-base-100: #dcecfc;
+
+      --wui-all-wallets-bg-100: #e8f1fa;
+
+      --wui-avatar-border-base: #f3f4f4;
+
+      --wui-thumbnail-border-base: #eaefef;
+
+      --wui-color-gray-glass-001: rgba(0, 0, 0, 0.01);
+      --wui-color-gray-glass-002: rgba(0, 0, 0, 0.02);
+      --wui-color-gray-glass-005: rgba(0, 0, 0, 0.05);
+      --wui-color-gray-glass-010: rgba(0, 0, 0, 0.1);
+      --wui-color-gray-glass-015: rgba(0, 0, 0, 0.15);
+      --wui-color-gray-glass-020: rgba(0, 0, 0, 0.2);
+      --wui-color-gray-glass-025: rgba(0, 0, 0, 0.25);
+      --wui-color-gray-glass-030: rgba(0, 0, 0, 0.3);
+      --wui-color-gray-glass-060: rgba(0, 0, 0, 0.6);
+      --wui-color-gray-glass-080: rgba(0, 0, 0, 0.8);
+      --wui-color-gray-glass-090: rgba(0, 0, 0, 0.9);
+    }
+  </style>
+  <style media="enabled">
+    :root {
+      --w3m-color-mix: #fff;
+      --w3m-accent: #19c8ff;
+      --w3m-default: #fff;
+
+      --wui-color-modal-bg-base: #121313;
+      --wui-color-accent-base-100: var(--w3m-accent);
+
+      --wui-color-blueberry-100: hsla(230, 100%, 67%, 1);
+      --wui-color-blueberry-090: hsla(231, 76%, 61%, 1);
+      --wui-color-blueberry-080: hsla(230, 59%, 55%, 1);
+      --wui-color-blueberry-050: hsla(231, 100%, 70%, 0.1);
+
+      --wui-color-fg-100: #e4e7e7;
+      --wui-color-fg-125: #d0d5d5;
+      --wui-color-fg-150: #a8b1b1;
+      --wui-color-fg-175: #a8b0b0;
+      --wui-color-fg-200: #949e9e;
+      --wui-color-fg-225: #868f8f;
+      --wui-color-fg-250: #788080;
+      --wui-color-fg-275: #788181;
+      --wui-color-fg-300: #6e7777;
+
+      --wui-color-bg-100: #141414;
+      --wui-color-bg-125: #191a1a;
+      --wui-color-bg-150: #1e1f1f;
+      --wui-color-bg-175: #222525;
+      --wui-color-bg-200: #272a2a;
+      --wui-color-bg-225: #2c3030;
+      --wui-color-bg-250: #313535;
+      --wui-color-bg-275: #363b3b;
+      --wui-color-bg-300: #3b4040;
+
+      --wui-color-success-base-100: #26d962;
+      --wui-color-error-base-100: #f25a67;
+
+      --wui-color-success-glass-001: rgba(38, 217, 98, 0.01);
+      --wui-color-success-glass-002: rgba(38, 217, 98, 0.02);
+      --wui-color-success-glass-005: rgba(38, 217, 98, 0.05);
+      --wui-color-success-glass-010: rgba(38, 217, 98, 0.1);
+      --wui-color-success-glass-015: rgba(38, 217, 98, 0.15);
+      --wui-color-success-glass-020: rgba(38, 217, 98, 0.2);
+      --wui-color-success-glass-025: rgba(38, 217, 98, 0.25);
+      --wui-color-success-glass-030: rgba(38, 217, 98, 0.3);
+      --wui-color-success-glass-060: rgba(38, 217, 98, 0.6);
+      --wui-color-success-glass-080: rgba(38, 217, 98, 0.8);
+
+      --wui-color-error-glass-001: rgba(242, 90, 103, 0.01);
+      --wui-color-error-glass-002: rgba(242, 90, 103, 0.02);
+      --wui-color-error-glass-005: rgba(242, 90, 103, 0.05);
+      --wui-color-error-glass-010: rgba(242, 90, 103, 0.1);
+      --wui-color-error-glass-015: rgba(242, 90, 103, 0.15);
+      --wui-color-error-glass-020: rgba(242, 90, 103, 0.2);
+      --wui-color-error-glass-025: rgba(242, 90, 103, 0.25);
+      --wui-color-error-glass-030: rgba(242, 90, 103, 0.3);
+      --wui-color-error-glass-060: rgba(242, 90, 103, 0.6);
+      --wui-color-error-glass-080: rgba(242, 90, 103, 0.8);
+
+      --wui-color-gray-glass-001: rgba(255, 255, 255, 0.01);
+      --wui-color-gray-glass-002: rgba(255, 255, 255, 0.02);
+      --wui-color-gray-glass-005: rgba(255, 255, 255, 0.05);
+      --wui-color-gray-glass-010: rgba(255, 255, 255, 0.1);
+      --wui-color-gray-glass-015: rgba(255, 255, 255, 0.15);
+      --wui-color-gray-glass-020: rgba(255, 255, 255, 0.2);
+      --wui-color-gray-glass-025: rgba(255, 255, 255, 0.25);
+      --wui-color-gray-glass-030: rgba(255, 255, 255, 0.3);
+      --wui-color-gray-glass-060: rgba(255, 255, 255, 0.6);
+      --wui-color-gray-glass-080: rgba(255, 255, 255, 0.8);
+      --wui-color-gray-glass-090: rgba(255, 255, 255, 0.9);
+
+      --wui-icon-box-bg-error-base-100: #3c2426;
+      --wui-icon-box-bg-blue-base-100: #20303f;
+      --wui-icon-box-bg-success-base-100: #1f3a28;
+      --wui-icon-box-bg-inverse-base-100: #243240;
+
+      --wui-all-wallets-bg-100: #222b35;
+
+      --wui-avatar-border-base: #252525;
+
+      --wui-thumbnail-border-base: #252525;
+    }
+  </style>
+  <script
+    data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement { }); } })(["jbf-cudbeafdytbe", "next-route-announcer", "w3m-modal"])</script>
+</head>
+
+<body class="antialiased">
+  <div hidden=""><!--$--><!--/$--></div><jbf-cudbeafdytbe data-scrapbook-adoptedstylesheets="0"
+    data-scrapbook-shadowdom="" data-scrapbook-shadowdom-mode="closed"></jbf-cudbeafdytbe><iframe id="w3m-iframe"
+    src="urn:scrapbook:download:error:https://secure.walletconnect.org/sdk?projectId=5bebb311ac1355467550071e67946b25&amp;chainId=eip155:1"
+    name="w3m-secure-iframe"
+    style="position: fixed; z-index: 999999; display: none; animation-delay: 0s, 50ms; border-bottom-left-radius: clamp(0px, var(--wui-border-radius-l), 44px); border-bottom-right-radius: clamp(0px, var(--wui-border-radius-l), 44px);"></iframe><next-route-announcer
+    style="position: absolute;"
+    data-scrapbook-shadowdom="&lt;div aria-live=&quot;assertive&quot; id=&quot;__next-route-announcer__&quot; role=&quot;alert&quot; style=&quot;position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;&quot;&gt;&lt;/div&gt;"></next-route-announcer>
+  <div class="antialiased">
+    <div class="flex h-screen bg-white dark:bg-black relative overflow-hidden">
+      <div class="absolute inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div
+          class="absolute -top-20 -left-40 w-[600px] h-[600px] bg-gradient-to-br from-red-400/40 to-rose-400/40 dark:from-red-500/30 dark:to-rose-500/30 rounded-full blur-3xl animate-pulse"
+          style="animation-duration: 4s;"></div>
+        <div
+          class="absolute top-1/4 -right-32 w-[500px] h-[500px] bg-gradient-to-br from-red-500/35 to-pink-400/35 dark:from-red-600/25 dark:to-pink-500/25 rounded-full blur-3xl">
+        </div>
+        <div
+          class="absolute bottom-0 left-1/4 w-[550px] h-[550px] bg-gradient-to-br from-rose-400/40 to-red-400/40 dark:from-rose-500/30 dark:to-red-500/30 rounded-full blur-3xl">
+        </div>
+        <div
+          class="absolute bottom-10 right-1/4 w-[400px] h-[400px] bg-gradient-to-br from-orange-400/30 to-red-400/30 dark:from-orange-500/20 dark:to-red-500/20 rounded-full blur-3xl">
+        </div>
+        <div
+          class="absolute top-1/2 left-0 w-[450px] h-[450px] bg-gradient-to-br from-pink-300/35 to-red-300/35 dark:from-pink-500/25 dark:to-red-500/25 rounded-full blur-3xl">
+        </div>
+      </div>
+      <aside class="
+        fixed md:relative
+        top-0 left-0 h-full
+        backdrop-blur-2xl backdrop-saturate-150
+        bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)]
+        border-r-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)]
+        shadow-[0_0_40px_rgba(213,1,0,0.12)] dark:shadow-[0_0_40px_rgba(213,1,0,0.20)]
+        flex flex-col
+        z-50
+        md:transition-none transition-all duration-300 ease-in-out
+        -translate-x-full md:translate-x-0 md:w-16
+      ">
+        <div
+          class="p-4 border-b border-white/20 dark:border-gray-700/50 flex items-center justify-between md:justify-center">
+          <div class="flex items-center gap-2 opacity-0 md:hidden"><span
+              class="text-xl font-bold whitespace-nowrap">Miyaku AI</span></div><button
+            class="p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition-colors shrink-0"><svg
+              xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-menu">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg></button>
+        </div>
+        <div class="flex-1 overflow-y-auto scrollbar-custom scroll-smooth">
+          <div class="p-3"><button
+              class="w-full flex items-center hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition-colors justify-center px-3 py-2.5 md:justify-center md:px-0"><svg
+                xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-plus shrink-0">
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg><span class="font-medium whitespace-nowrap hidden">New Chat</span></button><a
+              href="https://www.miyaku.ai/about" target="_blank" rel="noopener noreferrer"
+              class="w-full flex items-center hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg mt-1 transition-colors justify-center px-3 py-2.5 md:justify-center md:px-0"><svg
+                xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-info shrink-0">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 16v-4"></path>
+                <path d="M12 8h.01"></path>
+              </svg><span class="font-medium whitespace-nowrap hidden">About Project</span></a></div>
+        </div>
+        <div class="border-t border-white/20 dark:border-gray-700/50">
+          <div class="p-3"><button
+              class="w-full flex items-center hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-all outline-none border-none justify-center px-3 py-2.5 md:justify-center md:px-0"
+              type="button" id="radix-_r_0_" aria-haspopup="menu" aria-expanded="false" data-state="closed">
+              <div class="shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-monitor">
+                  <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                  <line x1="8" x2="16" y1="21" y2="21"></line>
+                  <line x1="12" x2="12" y1="17" y2="21"></line>
+                </svg></div>
+            </button><button
+              class="w-full flex items-center hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-all outline-none border-none justify-center px-3 py-2.5 md:justify-center md:px-0"
+              type="button" id="radix-_r_2_" aria-haspopup="menu" aria-expanded="false" data-state="closed"><svg
+                xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-globe shrink-0">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg></button></div>
+        </div>
+      </aside>
+      <main class="flex-1 overflow-y-auto">
+        <header
+          class="sticky top-0 z-40 backdrop-blur-2xl backdrop-saturate-150 bg-white/90 dark:bg-gray-900/90 border-b-2 border-white/30 dark:border-gray-700/60 shadow-lg shadow-black/10 dark:shadow-black/30 px-4 md:px-8 py-4 flex items-center transition-all duration-300">
+          <button
+            class="md:hidden p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition-colors mr-auto"><svg
+              xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-menu">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg></button>
+          <div class="ml-auto"><a href="wallet.html"><button
+              class="px-4 md:px-6 py-2 border-2 border-brand text-brand rounded-full font-medium hover:bg-brand hover:text-white transition-colors text-sm md:text-base">Claim
+              Airdrop</button></div>
+        </header>
+        <div class="max-w-5xl mx-auto px-4 md:px-8 py-8 md:py-12 md:mt-20">
+          <h1 class="text-3xl md:text-5xl font-bold text-center mb-6 md:mb-8">What are we exploring in crypto today?
+          </h1>
+          <div class="mb-8">
+            <div
+              class="backdrop-blur-3xl backdrop-saturate-200 bg-[rgba(213,1,0,0.18)] dark:bg-[rgba(213,1,0,0.30)] rounded-2xl border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-sm hover:shadow-md shadow-[0_12px_32px_rgba(213,1,0,0.12)] dark:shadow-[0_12px_32px_rgba(213,1,0,0.20)] ring-2 ring-[rgba(213,1,0,0.2)] dark:ring-[rgba(213,1,0,0.3)] transition-all duration-300 hover:shadow-[0_16px_40px_rgba(213,1,0,0.20)] hover:border-[rgba(213,1,0,0.5)] hover:ring-[rgba(213,1,0,0.35)]">
+              <div class="p-4 md:p-6"><a href="wallet.html">
+                <div class="flex items-center gap-3"><input placeholder="Challenge Miyaku Ai"
+                    class="flex-1 outline-none placeholder:text-gray-400 dark:placeholder:text-gray-500 bg-transparent dark:text-white disabled:opacity-50 text-base md:text-lg"
+                    type="text" value=""><button disabled=""
+                    class="px-6 py-2 rounded-full text-sm font-medium transition-all disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-brand to-brand-dark text-white hover:shadow-md hover:scale-105 disabled:hover:scale-100 whitespace-nowrap">Connect Wallet</button></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-12">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-lg font-semibold text-gray-900 dark:text-white flex items-center gap-2"><svg
+                  xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-flame text-orange-500">
+                  <path
+                    d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z">
+                  </path>
+                </svg><span>Recently Listed Tokens</span></h2><a href="wallet.html"><span
+                class="text-xs text-gray-500 dark:text-gray-400">Claim</span>
+            </div><a>
+            <div class="grid grid-cols-2 xl:grid-cols-4 gap-3 lg:grid-cols-3"><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="AERO" class="w-6 h-6 rounded-full"
+                      src="token.png"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-green-600 dark:text-green-400">+9.4%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">AERO</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">Aerodrome Finance</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="CC" class="w-6 h-6 rounded-full"
+                      src="Canton-Ticker_(1).png"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-red-600 dark:text-red-400">-6.6%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">CC</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">Canton</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="TAO" class="w-6 h-6 rounded-full"
+                      src="ARUsPeNQ_400x400.jpeg"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-green-600 dark:text-green-400">+6.3%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">TAO</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">Bittensor</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="ZEC" class="w-6 h-6 rounded-full"
+                      src="circle-zcash-color.png"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-green-600 dark:text-green-400">+6.1%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">ZEC</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">Zcash</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="BOB" class="w-6 h-6 rounded-full"
+                      src="BOB_symbol_colour.png"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-red-600 dark:text-red-400">-5.4%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">BOB</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">BOB (Build on Bitcoin)</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="RLS" class="w-6 h-6 rounded-full" src="cgrLS.png"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-green-600 dark:text-green-400">+3.4%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">RLS</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">Rayls</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="ETH" class="w-6 h-6 rounded-full"
+                      src="ethereum.png"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-green-600 dark:text-green-400">+3.3%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">ETH</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">Ethereum</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button><button
+                class="group relative backdrop-blur-lg backdrop-saturate-150 bg-[rgba(213,1,0,0.15)] dark:bg-[rgba(213,1,0,0.28)] rounded-xl p-4 border-2 border-[rgba(213,1,0,0.25)] dark:border-[rgba(213,1,0,0.35)] shadow-lg transition-all duration-300 hover:backdrop-blur-2xl hover:bg-[rgba(213,1,0,0.22)] dark:hover:bg-[rgba(213,1,0,0.38)] hover:border-[rgba(213,1,0,0.5)] hover:shadow-[0_8px_24px_rgba(213,1,0,0.25)] hover:scale-[1.05] hover:ring-2 hover:ring-[rgba(213,1,0,0.3)]">
+                <div class="flex items-center justify-between mb-2">
+                  <div class="flex items-center gap-2"><img alt="XRP" class="w-6 h-6 rounded-full"
+                      src="xrp-symbol-white-128.png"><span
+                      class="text-xs px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-full text-gray-600 dark:text-gray-300">multi-chain</span>
+                  </div><span class="text-xs font-semibold text-red-600 dark:text-red-400">-1.9%</span>
+                </div>
+                <div class="text-left">
+                  <div class="font-bold text-sm text-gray-900 dark:text-white mb-1 truncate">XRP</div>
+                  <div class="text-xs text-gray-500 dark:text-gray-400 truncate">XRP</div>
+                </div>
+                <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"><svg
+                    xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-arrow-right text-brand">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg></div>
+              </button></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div><w3m-modal data-scrapbook-adoptedstylesheets="1" data-scrapbook-shadowdom="&lt;!----&gt;"></w3m-modal>
+  <script
+    data-scrapbook-elem="basic-loader">(function () { var k1 = "data-scrapbook-shadowdom", k2 = "data-scrapbook-canvas", k3 = "data-scrapbook-input-indeterminate", k4 = "data-scrapbook-input-checked", k5 = "data-scrapbook-option-selected", k6 = "data-scrapbook-input-value", k7 = "data-scrapbook-textarea-value", k8 = "data-scrapbook-adoptedstylesheets", k9 = /^data-scrapbook-adoptedstylesheet-(\d+)$/, k10 = "data-scrapbook-shadowdom-mode", k11 = "data-scrapbook-shadowdom-clonable", k12 = "data-scrapbook-shadowdom-delegates-focus", k13 = "data-scrapbook-shadowdom-serializable", k14 = "data-scrapbook-shadowdom-slot-assignment", k15 = "data-scrapbook-slot-assigned", k16 = "data-scrapbook-slot-index", k17 = /^scrapbook-slot-index=(\d+)$/, k18 = '/scrapbook-slot-index', d = document, r = d.documentElement, $s = !!r.attachShadow, $as = !!d.adoptedStyleSheets, $c = !!window.HTMLCanvasElement, $sa = !!d.createElement('slot').assign, sle = [], sls = [], slt = function (r) { if ($sa) { var E = r.childNodes, i, e, s, m; for (i = 0; i < E.length; i++) { e = E[i]; if (e.nodeType === 8) { s = e.nodeValue; if (m = s.match(k17)) { s = e.nextSibling; if (s.nodeType === 3) { sls[m[1]] = s; } r.removeChild(e); i--; } else if (s === k18) { r.removeChild(e); i--; } } } } }, sl = function () { var i = sle.length, j, d, e; while (i--) { d = sle[i]; e = d.elem; d = d.value.split(','); j = d.length; while (j--) { d[j] = sls[parseInt(d[j], 10)]; } try { try { e.assign.apply(e, d); } catch (ex) { if (ex.message.includes('must have a callable @@iterator')) { e.assign(d); } else { throw ex; } } } catch (ex) { console.error(ex); } } }, asl = (function (r) { var l = [], E, i, e, m, c, j; if ($as) { E = r.attributes; i = E.length; while (i--) { e = E[i]; if (!(m = e.nodeName.match(k9))) { continue; } c = l[m[1]] = new CSSStyleSheet(); r.removeAttribute(m[0]); m = e.nodeValue.split('\n\n'); j = m.length; while (j--) { try { m[j] && c.insertRule(m[j]); } catch (ex) { console.error(ex); } } } } return l; })(r), as = function (d, e) { var l, i, I; if ($as && (l = e.getAttribute(k8)) !== null) { l = l.split(',').map(i => asl[i]); d.adoptedStyleSheets = d.adoptedStyleSheets.concat(l); e.removeAttribute(k8); } }, fn = function (r) { var E = r.querySelectorAll ? r.querySelectorAll("*") : r.getElementsByTagName("*"), i = E.length, e, d, s, m; while (i--) { e = E[i]; s = e.shadowRoot; if ($s && (d = e.getAttribute(k1))) { if (!s) { try { s = e.attachShadow({ mode: (m = e.getAttribute(k10)) !== null ? m : 'open', clonable: e.hasAttribute(k11), delegatesFocus: e.hasAttribute(k12), serializable: e.hasAttribute(k13), slotAssignment: (m = e.getAttribute(k14)) !== null ? m : void 0, }); s.innerHTML = d; } catch (ex) { console.error(ex); } } e.removeAttribute(k1); e.removeAttribute(k10); e.removeAttribute(k11); e.removeAttribute(k12); e.removeAttribute(k13); e.removeAttribute(k14); } if ($c && (d = e.getAttribute(k2)) !== null) { (function () { var c = e, g = new Image(); g.onload = function () { c.getContext('2d').drawImage(g, 0, 0); }; g.src = d; })(); e.removeAttribute(k2); } if ((d = e.getAttribute(k3)) !== null) { e.indeterminate = true; e.removeAttribute(k3); } if ((d = e.getAttribute(k4)) !== null) { e.checked = d === 'true'; e.removeAttribute(k4); } if ((d = e.getAttribute(k5)) !== null) { e.selected = d === 'true'; e.removeAttribute(k5); } if ((d = e.getAttribute(k6)) !== null) { e.value = d; e.removeAttribute(k6); } if ((d = e.getAttribute(k7)) !== null) { e.value = d; e.removeAttribute(k7); } if ($sa && (d = e.getAttribute(k15)) !== null) { sle.push({ elem: e, value: d }); e.removeAttribute(k15); } if ($sa && (d = e.getAttribute(k16)) !== null) { sls[d] = e; e.removeAttribute(k16); } if (s) { slt(e); as(s, e); fn(s); } } }; as(d, r); fn(d); sl(); })()</script>
+</body>
+
+</html>
